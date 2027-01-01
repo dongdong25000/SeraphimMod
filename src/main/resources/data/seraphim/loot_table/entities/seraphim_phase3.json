@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "seraphim:entities/seraphim_phase3",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seraphim:chaos_crystal",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 12.0,
+                "min": 5.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seraphim:blood_dagger"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seraphim:solar_scepter"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "seraphim:sad_head"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "seraphim:cold_face_head"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "seraphim:angry_head"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

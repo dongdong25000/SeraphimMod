@@ -1,0 +1,7330 @@
+[
+ {
+  "name": "helm_core",
+  "group": "head",
+  "from": [
+   -4.6,
+   30.4,
+   -4.1
+  ],
+  "to": [
+   4.6,
+   36.5,
+   4.4
+  ],
+  "origin": [
+   0.0,
+   33.45,
+   0.15
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "darkmetal",
+   "s": "helm_back",
+   "e": "helmet_side",
+   "w": "helmet_side",
+   "u": "w_sh",
+   "d": "darkmetal"
+  }
+ },
+ {
+  "name": "helm_face",
+  "group": "head",
+  "from": [
+   -3.9,
+   29.9,
+   -5.25
+  ],
+  "to": [
+   3.9,
+   33.85,
+   -4.0
+  ],
+  "origin": [
+   0.0,
+   31.875,
+   -4.625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "helmet_face",
+   "s": "w_sh",
+   "e": "w_sh",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "eye_band",
+  "group": "head",
+  "from": [
+   -3.84,
+   33.2,
+   -5.34
+  ],
+  "to": [
+   3.84,
+   34.9,
+   -3.95
+  ],
+  "origin": [
+   0.0,
+   34.05,
+   -4.645
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "eye_band",
+   "s": "darkmetal",
+   "e": "darkmetal",
+   "w": "darkmetal",
+   "u": "darkmetal",
+   "d": "darkmetal"
+  }
+ },
+ {
+  "name": "helm_brow",
+  "group": "head",
+  "from": [
+   -5.05,
+   34.7,
+   -5.58
+  ],
+  "to": [
+   5.05,
+   36.35,
+   -4.05
+  ],
+  "origin": [
+   0.0,
+   35.525,
+   -4.815
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "helm_brow",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "helm_cheek_l_l",
+  "group": "head",
+  "from": [
+   3.95,
+   30.55,
+   -5.3
+  ],
+  "to": [
+   5.25,
+   35.15,
+   -2.95
+  ],
+  "origin": [
+   4.6,
+   32.85,
+   -4.125
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "cheek_front",
+   "s": "w_sh",
+   "e": "helm_side_plate",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "helm_cheek_l_r",
+  "group": "head",
+  "from": [
+   -5.25,
+   30.55,
+   -5.3
+  ],
+  "to": [
+   -3.95,
+   35.15,
+   -2.95
+  ],
+  "origin": [
+   -4.6,
+   32.85,
+   -4.125
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "cheek_front",
+   "s": "w_sh",
+   "e": "w_sh",
+   "w": "helm_side_plate",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "crown_band",
+  "group": "head",
+  "from": [
+   -5.35,
+   36.2,
+   -5.45
+  ],
+  "to": [
+   5.35,
+   37.75,
+   5.45
+  ],
+  "origin": [
+   0.0,
+   36.975,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "crown_front",
+   "s": "crown_back",
+   "e": "crown_side",
+   "w": "crown_side",
+   "u": "crown_top",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "crown_spire",
+  "group": "head",
+  "from": [
+   -1.4,
+   37.45,
+   -4.65
+  ],
+  "to": [
+   1.4,
+   42.4,
+   -3.5
+  ],
+  "origin": [
+   0.0,
+   39.925,
+   -4.075
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "crown_spire",
+   "s": "crown_spire",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "crown_fin_l",
+  "group": "head",
+  "from": [
+   1.25,
+   37.6,
+   -4.3
+  ],
+  "to": [
+   3.55,
+   39.55,
+   -3.58
+  ],
+  "origin": [
+   1.35,
+   37.75,
+   -3.94
+  ],
+  "rot": [
+   0,
+   0,
+   24
+  ],
+  "faces": {
+   "n": "crown_fin",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "crown_fin_r",
+  "group": "head",
+  "from": [
+   -3.55,
+   37.6,
+   -4.3
+  ],
+  "to": [
+   -1.25,
+   39.55,
+   -3.58
+  ],
+  "origin": [
+   -1.35,
+   37.75,
+   -3.94
+  ],
+  "rot": [
+   0,
+   0,
+   -24
+  ],
+  "faces": {
+   "n": "crown_fin",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "halo",
+  "group": "head",
+  "from": [
+   -5.9,
+   34.2,
+   5.62
+  ],
+  "to": [
+   5.9,
+   44.3,
+   6.35
+  ],
+  "origin": [
+   0.0,
+   39.25,
+   5.985
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "halo_disc",
+   "s": "halo_disc",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "torso_core",
+  "group": "body",
+  "from": [
+   -8.0,
+   19.0,
+   -4.5
+  ],
+  "to": [
+   8.0,
+   28.8,
+   4.5
+  ],
+  "origin": [
+   0.0,
+   23.9,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "darkmetal",
+   "s": "w_sh",
+   "e": "chest_side",
+   "w": "chest_side",
+   "u": "w_sh",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "chest_plate",
+  "group": "body",
+  "from": [
+   -8.2,
+   18.95,
+   -5.9
+  ],
+  "to": [
+   8.2,
+   28.7,
+   -4.4
+  ],
+  "origin": [
+   0.0,
+   23.825,
+   -5.15
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "chest_plate",
+   "s": "w_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "chest_back_plate",
+  "group": "body",
+  "from": [
+   -7.8,
+   19.6,
+   4.42
+  ],
+  "to": [
+   7.8,
+   28.7,
+   5.58
+  ],
+  "origin": [
+   0.0,
+   24.15,
+   5.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "chest_back",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "chest_spine",
+  "group": "body",
+  "from": [
+   -1.0,
+   19.8,
+   5.0
+  ],
+  "to": [
+   1.0,
+   29.2,
+   6.1
+  ],
+  "origin": [
+   0.0,
+   24.5,
+   5.55
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "chest_spine",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "neck_core",
+  "group": "body",
+  "from": [
+   -2.6,
+   29.2,
+   -2.6
+  ],
+  "to": [
+   2.6,
+   30.6,
+   2.6
+  ],
+  "origin": [
+   0.0,
+   29.9,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "darkmetal",
+   "s": "darkmetal",
+   "e": "darkmetal",
+   "w": "darkmetal",
+   "u": "darkmetal",
+   "d": "darkmetal"
+  }
+ },
+ {
+  "name": "collar",
+  "group": "body",
+  "from": [
+   -5.8,
+   28.95,
+   -4.9
+  ],
+  "to": [
+   5.8,
+   30.15,
+   4.9
+  ],
+  "origin": [
+   0.0,
+   29.55,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "collar_front",
+   "s": "collar_back",
+   "e": "collar_side",
+   "w": "collar_side",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "emblem_boss",
+  "group": "body",
+  "from": [
+   -2.25,
+   21.45,
+   -6.5
+  ],
+  "to": [
+   2.25,
+   25.95,
+   -5.8
+  ],
+  "origin": [
+   0,
+   23.7,
+   -6.15
+  ],
+  "rot": [
+   0,
+   0,
+   45
+  ],
+  "faces": {
+   "n": "emblem_gem",
+   "s": "emblem_gem",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_dark",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "hip_core",
+  "group": "body",
+  "from": [
+   -6.8,
+   12.2,
+   -4.1
+  ],
+  "to": [
+   6.8,
+   19.2,
+   4.1
+  ],
+  "origin": [
+   0.0,
+   15.7,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_plate",
+   "s": "w_plate",
+   "e": "w_sh",
+   "w": "w_sh",
+   "u": "w_sh",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "belt",
+  "group": "body",
+  "from": [
+   -7.55,
+   16.2,
+   -5.25
+  ],
+  "to": [
+   7.55,
+   17.95,
+   5.25
+  ],
+  "origin": [
+   0.0,
+   17.075,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "belt_front",
+   "s": "belt_back",
+   "e": "belt_side",
+   "w": "belt_side",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tasset_side_l_l",
+  "group": "body",
+  "from": [
+   6.78,
+   11.6,
+   -4.15
+  ],
+  "to": [
+   8.5,
+   16.9,
+   3.9
+  ],
+  "origin": [
+   7.64,
+   14.25,
+   -0.125
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "w_sh",
+   "e": "tasset_side",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "tasset_side_l_r",
+  "group": "body",
+  "from": [
+   -8.5,
+   11.6,
+   -4.15
+  ],
+  "to": [
+   -6.78,
+   16.9,
+   3.9
+  ],
+  "origin": [
+   -7.64,
+   14.25,
+   -0.125
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "w_sh",
+   "e": "w_sh",
+   "w": "tasset_side",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "fauld_front_l_l",
+  "group": "body",
+  "from": [
+   3.5,
+   11.3,
+   -5.1
+  ],
+  "to": [
+   6.85,
+   16.35,
+   -4.2
+  ],
+  "origin": [
+   5.175,
+   13.825,
+   -4.65
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "fauld_front",
+   "s": "w_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "fauld_front_l_r",
+  "group": "body",
+  "from": [
+   -6.85,
+   11.3,
+   -5.1
+  ],
+  "to": [
+   -3.5,
+   16.35,
+   -4.2
+  ],
+  "origin": [
+   -5.175,
+   13.825,
+   -4.65
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "fauld_front",
+   "s": "w_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "pauldron_main_l_l",
+  "group": "body",
+  "from": [
+   7.4,
+   28.6,
+   -4.6
+  ],
+  "to": [
+   16.0,
+   33.8,
+   4.6
+  ],
+  "origin": [
+   11.7,
+   31.2,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "pauldron_main_front",
+   "s": "pauldron_main_back",
+   "e": "pauldron_side",
+   "w": "w_sh",
+   "u": "pauldron_main_top",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "pauldron_main_l_r",
+  "group": "body",
+  "from": [
+   -16.0,
+   28.6,
+   -4.6
+  ],
+  "to": [
+   -7.4,
+   33.8,
+   4.6
+  ],
+  "origin": [
+   -11.7,
+   31.2,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "pauldron_main_front",
+   "s": "pauldron_main_back",
+   "e": "w_sh",
+   "w": "pauldron_side",
+   "u": "pauldron_main_top",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "pauldron_outer_l_l",
+  "group": "body",
+  "from": [
+   14.2,
+   26.0,
+   -4.1
+  ],
+  "to": [
+   17.6,
+   32.4,
+   4.1
+  ],
+  "origin": [
+   15.9,
+   29.2,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "pauldron_outer_edge",
+   "s": "pauldron_outer_edge",
+   "e": "pauldron_outer",
+   "w": "w_sh",
+   "u": "g_plate",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "pauldron_outer_l_r",
+  "group": "body",
+  "from": [
+   -17.6,
+   26.0,
+   -4.1
+  ],
+  "to": [
+   -14.2,
+   32.4,
+   4.1
+  ],
+  "origin": [
+   -15.9,
+   29.2,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "pauldron_outer_edge",
+   "s": "pauldron_outer_edge",
+   "e": "w_sh",
+   "w": "pauldron_outer",
+   "u": "g_plate",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tabard_main",
+  "group": "cape_front",
+  "from": [
+   -2.65,
+   8.9,
+   -4.9
+  ],
+  "to": [
+   2.65,
+   17.35,
+   -4.15
+  ],
+  "origin": [
+   0.0,
+   13.125,
+   -4.525
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "tabard_main",
+   "s": "w_sh",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "tabard_trim_l_l",
+  "group": "cape_front",
+  "from": [
+   2.55,
+   8.85,
+   -4.97
+  ],
+  "to": [
+   3.35,
+   17.4,
+   -4.1
+  ],
+  "origin": [
+   2.95,
+   13.125,
+   -4.535
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "tabard_trim",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tabard_trim_l_r",
+  "group": "cape_front",
+  "from": [
+   -3.35,
+   8.85,
+   -4.97
+  ],
+  "to": [
+   -2.55,
+   17.4,
+   -4.1
+  ],
+  "origin": [
+   -2.95,
+   13.125,
+   -4.535
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "tabard_trim",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tabard_lower",
+  "group": "cape_front",
+  "from": [
+   -2.2,
+   5.8,
+   -5.05
+  ],
+  "to": [
+   2.2,
+   9.15,
+   -4.3
+  ],
+  "origin": [
+   0.0,
+   7.475,
+   -4.675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "tabard_lower",
+   "s": "w_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "tabard_tip",
+  "group": "cape_front",
+  "from": [
+   -1.15,
+   4.4,
+   -5.15
+  ],
+  "to": [
+   1.15,
+   5.95,
+   -4.4
+  ],
+  "origin": [
+   0.0,
+   5.175,
+   -4.775
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "tabard_tip",
+   "s": "w_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "cape_center",
+  "group": "cape_back",
+  "from": [
+   -3.4,
+   5.2,
+   5.12
+  ],
+  "to": [
+   3.4,
+   18.2,
+   6.12
+  ],
+  "origin": [
+   0.0,
+   11.7,
+   5.62
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "cape_back",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "w_plate",
+   "d": "g_plate"
+  }
+ },
+ {
+  "name": "cape_center_tip",
+  "group": "cape_back",
+  "from": [
+   -1.9,
+   3.7,
+   5.22
+  ],
+  "to": [
+   1.9,
+   5.35,
+   6.2
+  ],
+  "origin": [
+   0.0,
+   4.525,
+   5.71
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "cape_back_tip",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_plate",
+   "d": "g_plate"
+  }
+ },
+ {
+  "name": "cape_clasp",
+  "group": "cape_back",
+  "from": [
+   -1.2,
+   17.55,
+   4.95
+  ],
+  "to": [
+   1.2,
+   18.85,
+   6.3
+  ],
+  "origin": [
+   0.0,
+   18.2,
+   5.625
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "gem_small",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "cape_tail_l",
+  "group": "cape_back",
+  "from": [
+   3.0,
+   6.4,
+   5.18
+  ],
+  "to": [
+   6.2,
+   18.1,
+   6.02
+  ],
+  "origin": [
+   3.05,
+   18.1,
+   5.6
+  ],
+  "rot": [
+   0,
+   0,
+   5
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "cape_back_side",
+   "e": "g_dark",
+   "w": "g_plate",
+   "u": "w_plate",
+   "d": "g_plate"
+  }
+ },
+ {
+  "name": "cape_tail_r",
+  "group": "cape_back",
+  "from": [
+   -6.2,
+   6.4,
+   5.18
+  ],
+  "to": [
+   -3.0,
+   18.1,
+   6.02
+  ],
+  "origin": [
+   -3.05,
+   18.1,
+   5.6
+  ],
+  "rot": [
+   0,
+   0,
+   -5
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "cape_back_side",
+   "e": "g_plate",
+   "w": "g_dark",
+   "u": "w_plate",
+   "d": "g_plate"
+  }
+ },
+ {
+  "name": "thigh_l",
+  "group": "leg_left",
+  "from": [
+   1.45,
+   9.9,
+   -2.75
+  ],
+  "to": [
+   6.15,
+   17.6,
+   2.75
+  ],
+  "origin": [
+   3.8,
+   13.75,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "thigh_front",
+   "s": "thigh_back",
+   "e": "thigh_outer",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "knee_l",
+  "group": "leg_left",
+  "from": [
+   1.3,
+   8.7,
+   -3.9
+  ],
+  "to": [
+   6.3,
+   10.9,
+   2.6
+  ],
+  "origin": [
+   3.8,
+   9.8,
+   -0.65
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "knee_guard",
+   "s": "knee_back",
+   "e": "knee_side",
+   "w": "w_sh",
+   "u": "g_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "greave_l",
+  "group": "leg_left",
+  "from": [
+   1.65,
+   3.6,
+   -2.65
+  ],
+  "to": [
+   5.95,
+   9.3,
+   2.65
+  ],
+  "origin": [
+   3.8,
+   6.45,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "greave_front",
+   "s": "greave_back",
+   "e": "greave_side",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "boot_l",
+  "group": "leg_left",
+  "from": [
+   1.2,
+   0.0,
+   -5.0
+  ],
+  "to": [
+   6.4,
+   4.4,
+   3.25
+  ],
+  "origin": [
+   3.8,
+   2.2,
+   -0.875
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "boot_front",
+   "s": "boot_heel",
+   "e": "boot_side",
+   "w": "w_sh",
+   "u": "w_hi",
+   "d": "brown"
+  }
+ },
+ {
+  "name": "thigh_r",
+  "group": "leg_right",
+  "from": [
+   -6.15,
+   9.9,
+   -2.75
+  ],
+  "to": [
+   -1.45,
+   17.6,
+   2.75
+  ],
+  "origin": [
+   -3.8,
+   13.75,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "thigh_front",
+   "s": "thigh_back",
+   "e": "w_sh",
+   "w": "thigh_outer",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "knee_r",
+  "group": "leg_right",
+  "from": [
+   -6.3,
+   8.7,
+   -3.9
+  ],
+  "to": [
+   -1.3,
+   10.9,
+   2.6
+  ],
+  "origin": [
+   -3.8,
+   9.8,
+   -0.65
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "knee_guard",
+   "s": "knee_back",
+   "e": "w_sh",
+   "w": "knee_side",
+   "u": "g_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "greave_r",
+  "group": "leg_right",
+  "from": [
+   -5.95,
+   3.6,
+   -2.65
+  ],
+  "to": [
+   -1.65,
+   9.3,
+   2.65
+  ],
+  "origin": [
+   -3.8,
+   6.45,
+   0.0
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "greave_front",
+   "s": "greave_back",
+   "e": "w_sh",
+   "w": "greave_side",
+   "u": "w_hi",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "boot_r",
+  "group": "leg_right",
+  "from": [
+   -6.4,
+   0.0,
+   -5.0
+  ],
+  "to": [
+   -1.2,
+   4.4,
+   3.25
+  ],
+  "origin": [
+   -3.8,
+   2.2,
+   -0.875
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "boot_front",
+   "s": "boot_heel",
+   "e": "w_sh",
+   "w": "boot_side",
+   "u": "w_hi",
+   "d": "brown"
+  }
+ },
+ {
+  "name": "upper_arm_l",
+  "group": "arm_left",
+  "from": [
+   7.65,
+   18.15,
+   -2.35
+  ],
+  "to": [
+   12.35,
+   26.35,
+   2.35
+  ],
+  "origin": [
+   10,
+   27.5,
+   0
+  ],
+  "rot": [
+   46.2441,
+   0.0,
+   -4.0717
+  ],
+  "faces": {
+   "n": "arm_upper",
+   "s": "arm_upper",
+   "e": "arm_upper",
+   "w": "arm_upper",
+   "u": "w_sh",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "elbow_cop_l",
+  "group": "arm_left",
+  "from": [
+   7.2089,
+   19.6516,
+   -9.5229
+  ],
+  "to": [
+   11.8089,
+   21.5516,
+   -4.9229
+  ],
+  "origin": [
+   9.5089,
+   20.6016,
+   -7.2229
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "elbow_cop",
+   "s": "elbow_cop",
+   "e": "elbow_cop",
+   "w": "elbow_cop",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "vambrace_l",
+  "group": "arm_left",
+  "from": [
+   7.0089,
+   10.4516,
+   -9.7229
+  ],
+  "to": [
+   12.0089,
+   19.4516,
+   -4.7229
+  ],
+  "origin": [
+   9.5089,
+   20.6016,
+   -7.2229
+  ],
+  "rot": [
+   16.7876,
+   0.0,
+   -57.397
+  ],
+  "faces": {
+   "n": "vambrace",
+   "s": "vambrace",
+   "e": "vambrace",
+   "w": "vambrace",
+   "u": "g_dark",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "fist_l",
+  "group": "arm_left",
+  "from": [
+   -1.5128,
+   13.2772,
+   -12.6
+  ],
+  "to": [
+   2.7872,
+   16.5772,
+   -8.2
+  ],
+  "origin": [
+   0.6372,
+   14.9272,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "gauntlet_fist",
+   "s": "gauntlet_fist",
+   "e": "gauntlet_fist",
+   "w": "gauntlet_fist",
+   "u": "g_dark",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "upper_arm_r",
+  "group": "arm_right",
+  "from": [
+   -12.35,
+   18.15,
+   -2.35
+  ],
+  "to": [
+   -7.65,
+   26.35,
+   2.35
+  ],
+  "origin": [
+   -10,
+   27.5,
+   0
+  ],
+  "rot": [
+   49.1972,
+   0.0,
+   33.2384
+  ],
+  "faces": {
+   "n": "arm_upper",
+   "s": "arm_upper",
+   "e": "arm_upper",
+   "w": "arm_upper",
+   "u": "w_sh",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "elbow_cop_r",
+  "group": "arm_right",
+  "from": [
+   -8.7182,
+   21.0845,
+   -9.8696
+  ],
+  "to": [
+   -4.1182,
+   22.9845,
+   -5.2696
+  ],
+  "origin": [
+   -6.4182,
+   22.0345,
+   -7.5696
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "elbow_cop",
+   "s": "elbow_cop",
+   "e": "elbow_cop",
+   "w": "elbow_cop",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "vambrace_r",
+  "group": "arm_right",
+  "from": [
+   -8.9182,
+   11.8845,
+   -10.0696
+  ],
+  "to": [
+   -3.9182,
+   20.8845,
+   -5.0696
+  ],
+  "origin": [
+   -6.4182,
+   22.0345,
+   -7.5696
+  ],
+  "rot": [
+   14.9103,
+   0.0,
+   64.5863
+  ],
+  "faces": {
+   "n": "vambrace",
+   "s": "vambrace",
+   "e": "vambrace",
+   "w": "vambrace",
+   "u": "g_dark",
+   "d": "w_sh"
+  }
+ },
+ {
+  "name": "fist_r",
+  "group": "arm_right",
+  "from": [
+   1.0328,
+   15.8228,
+   -12.6
+  ],
+  "to": [
+   5.3328,
+   19.1228,
+   -8.2
+  ],
+  "origin": [
+   3.1828,
+   17.4728,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "gauntlet_fist",
+   "s": "gauntlet_fist",
+   "e": "gauntlet_fist",
+   "w": "gauntlet_fist",
+   "u": "g_dark",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "pommel_core",
+  "group": "sword",
+  "from": [
+   -0.19,
+   7.5,
+   -11.9
+  ],
+  "to": [
+   4.01,
+   9.75,
+   -8.9
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "sword_pommel",
+   "s": "sword_pommel",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "pommel_tip",
+  "group": "sword",
+  "from": [
+   0.91,
+   6.55,
+   -11.4
+  ],
+  "to": [
+   2.91,
+   7.58,
+   -9.4
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "gem_small",
+   "s": "gem_small",
+   "e": "g_hi",
+   "w": "g_hi",
+   "u": "g_dark",
+   "d": "g_hi"
+  }
+ },
+ {
+  "name": "pommel_stud_l",
+  "group": "sword",
+  "from": [
+   3.99,
+   7.95,
+   -11.3
+  ],
+  "to": [
+   4.81,
+   9.1,
+   -9.5
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_hi",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "pommel_stud_r",
+  "group": "sword",
+  "from": [
+   -0.99,
+   7.95,
+   -11.3
+  ],
+  "to": [
+   -0.17,
+   9.1,
+   -9.5
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_hi",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "grip_core",
+  "group": "sword",
+  "from": [
+   0.76,
+   10.4,
+   -11.55
+  ],
+  "to": [
+   3.06,
+   20.55,
+   -9.25
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "grip_wrap",
+   "s": "grip_wrap",
+   "e": "grip_wrap",
+   "w": "grip_wrap",
+   "u": "g_dark",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "grip_ring_low",
+  "group": "sword",
+  "from": [
+   0.49,
+   9.7,
+   -11.82
+  ],
+  "to": [
+   3.33,
+   10.48,
+   -8.98
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "grip_ring",
+   "s": "grip_ring",
+   "e": "grip_ring",
+   "w": "grip_ring",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "grip_ring_mid",
+  "group": "sword",
+  "from": [
+   0.49,
+   12.0,
+   -11.82
+  ],
+  "to": [
+   3.33,
+   12.7,
+   -8.98
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "grip_ring",
+   "s": "grip_ring",
+   "e": "grip_ring",
+   "w": "grip_ring",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "grip_ring_up",
+  "group": "sword",
+  "from": [
+   0.43,
+   20.2,
+   -11.88
+  ],
+  "to": [
+   3.39,
+   21.15,
+   -8.92
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "grip_ring",
+   "s": "grip_ring",
+   "e": "grip_ring",
+   "w": "grip_ring",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "guard_bar",
+  "group": "sword",
+  "from": [
+   -4.69,
+   21.0,
+   -11.55
+  ],
+  "to": [
+   8.51,
+   23.8,
+   -9.25
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "guard_front",
+   "s": "guard_front",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_dark",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "quillon_l",
+  "group": "sword",
+  "from": [
+   8.41,
+   21.1,
+   -11.72
+  ],
+  "to": [
+   9.91,
+   23.7,
+   -9.08
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "quillon",
+   "s": "quillon",
+   "e": "g_plate",
+   "w": "g_hi",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "quillon_r",
+  "group": "sword",
+  "from": [
+   -6.09,
+   21.1,
+   -11.72
+  ],
+  "to": [
+   -4.59,
+   23.7,
+   -9.08
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "quillon",
+   "s": "quillon",
+   "e": "g_hi",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "guard_boss_front",
+  "group": "sword",
+  "from": [
+   0.06,
+   20.75,
+   -12.65
+  ],
+  "to": [
+   3.76,
+   24.05,
+   -11.5
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "guard_boss",
+   "s": "g_hi",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "guard_boss_back",
+  "group": "sword",
+  "from": [
+   0.06,
+   20.75,
+   -9.3
+  ],
+  "to": [
+   3.76,
+   24.05,
+   -8.15
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_hi",
+   "s": "guard_boss",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "guard_fin_l",
+  "group": "sword",
+  "from": [
+   5.21,
+   23.62,
+   -11.18
+  ],
+  "to": [
+   6.41,
+   25.15,
+   -9.62
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "quillon",
+   "s": "quillon",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "guard_fin_r",
+  "group": "sword",
+  "from": [
+   -2.59,
+   23.62,
+   -11.18
+  ],
+  "to": [
+   -1.39,
+   25.15,
+   -9.62
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "quillon",
+   "s": "quillon",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "blade_core_strip",
+  "group": "sword",
+  "from": [
+   0.66,
+   23.5,
+   -11.5
+  ],
+  "to": [
+   3.16,
+   44.2,
+   -9.3
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_core",
+   "s": "blade_core",
+   "e": "steel",
+   "w": "steel",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "blade_bevel_l",
+  "group": "sword",
+  "from": [
+   3.06,
+   23.6,
+   -11.25
+  ],
+  "to": [
+   5.06,
+   44.1,
+   -9.55
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_bevel",
+   "s": "blade_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "blade_bevel_r",
+  "group": "sword",
+  "from": [
+   -1.24,
+   23.6,
+   -11.25
+  ],
+  "to": [
+   0.76,
+   44.1,
+   -9.55
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_bevel",
+   "s": "blade_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "ricasso_front",
+  "group": "sword",
+  "from": [
+   -0.69,
+   23.9,
+   -11.9
+  ],
+  "to": [
+   4.51,
+   25.9,
+   -11.48
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "quillon",
+   "s": "g_hi",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "ricasso_back",
+  "group": "sword",
+  "from": [
+   -0.69,
+   23.9,
+   -9.32
+  ],
+  "to": [
+   4.51,
+   25.9,
+   -8.9
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_hi",
+   "s": "quillon",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "ricasso_edge_l",
+  "group": "sword",
+  "from": [
+   5.03,
+   23.7,
+   -11.35
+  ],
+  "to": [
+   5.36,
+   26.6,
+   -9.45
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "g_dark",
+   "e": "g_plate",
+   "w": "g_hi",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "ricasso_edge_r",
+  "group": "sword",
+  "from": [
+   -1.54,
+   23.7,
+   -11.35
+  ],
+  "to": [
+   -1.21,
+   26.6,
+   -9.45
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "g_dark",
+   "e": "g_hi",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_l1",
+  "group": "sword",
+  "from": [
+   2.64,
+   44.05,
+   -11.2
+  ],
+  "to": [
+   4.26,
+   46.41,
+   -9.6
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_r1",
+  "group": "sword",
+  "from": [
+   -0.44,
+   44.05,
+   -11.2
+  ],
+  "to": [
+   1.18,
+   46.41,
+   -9.6
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_core1",
+  "group": "sword",
+  "from": [
+   1.06,
+   44.0,
+   -11.35
+  ],
+  "to": [
+   2.76,
+   46.45,
+   -9.45
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_core",
+   "s": "blade_tip_core",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_l2",
+  "group": "sword",
+  "from": [
+   2.34,
+   46.3,
+   -11.12
+  ],
+  "to": [
+   3.36,
+   48.61,
+   -9.68
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_r2",
+  "group": "sword",
+  "from": [
+   0.46,
+   46.3,
+   -11.12
+  ],
+  "to": [
+   1.48,
+   48.61,
+   -9.68
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_core2",
+  "group": "sword",
+  "from": [
+   1.36,
+   46.25,
+   -11.25
+  ],
+  "to": [
+   2.46,
+   48.65,
+   -9.55
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_core",
+   "s": "blade_tip_core",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_l3",
+  "group": "sword",
+  "from": [
+   2.04,
+   48.5,
+   -11.02
+  ],
+  "to": [
+   2.59,
+   50.61,
+   -9.78
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_side_r3",
+  "group": "sword",
+  "from": [
+   1.23,
+   48.5,
+   -11.02
+  ],
+  "to": [
+   1.78,
+   50.61,
+   -9.78
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_bevel",
+   "s": "blade_tip_bevel",
+   "e": "steel",
+   "w": "steel",
+   "u": "steel",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "tip_core3",
+  "group": "sword",
+  "from": [
+   1.66,
+   48.45,
+   -11.12
+  ],
+  "to": [
+   2.16,
+   50.65,
+   -9.68
+  ],
+  "origin": [
+   1.91,
+   16.2,
+   -10.4
+  ],
+  "rot": [
+   0,
+   0,
+   -45.0
+  ],
+  "faces": {
+   "n": "blade_tip_core",
+   "s": "blade_tip_core",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_root_mount_l",
+  "group": "wing_left",
+  "from": [
+   6.1,
+   29.1,
+   4.3
+  ],
+  "to": [
+   10.3,
+   32.9,
+   6.25
+  ],
+  "origin": [
+   8.2,
+   31.0,
+   5.275
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "wing_root",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_root_crest_l",
+  "group": "wing_left",
+  "from": [
+   7.1,
+   30.1,
+   6.2
+  ],
+  "to": [
+   9.5,
+   32.1,
+   6.95
+  ],
+  "origin": [
+   8.3,
+   31.1,
+   6.575
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "gem_small",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_root_band_l",
+  "group": "wing_left",
+  "from": [
+   6.25,
+   31.3,
+   4.2
+  ],
+  "to": [
+   10.15,
+   32.35,
+   6.38
+  ],
+  "origin": [
+   8.2,
+   31.825,
+   5.29
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar1_l",
+  "group": "wing_left",
+  "from": [
+   8.8,
+   31.85,
+   8.62
+  ],
+  "to": [
+   13.3607,
+   33.35,
+   9.24
+  ],
+  "origin": [
+   8.8,
+   32.6,
+   8.93
+  ],
+  "rot": [
+   0,
+   0,
+   52.125
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar2_l",
+  "group": "wing_left",
+  "from": [
+   11.6,
+   35.49,
+   8.695
+  ],
+  "to": [
+   15.8802,
+   36.91,
+   9.315
+  ],
+  "origin": [
+   11.6,
+   36.2,
+   9.005
+  ],
+  "rot": [
+   0,
+   0,
+   37.4054
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint2_l",
+  "group": "wing_left",
+  "from": [
+   10.88,
+   35.48,
+   8.645
+  ],
+  "to": [
+   12.32,
+   36.92,
+   9.585
+  ],
+  "origin": [
+   11.6,
+   36.2,
+   9.115
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar3_l",
+  "group": "wing_left",
+  "from": [
+   15.0,
+   38.13,
+   8.77
+  ],
+  "to": [
+   19.1761,
+   39.47,
+   9.39
+  ],
+  "origin": [
+   15.0,
+   38.8,
+   9.08
+  ],
+  "rot": [
+   0,
+   0,
+   16.6992
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint3_l",
+  "group": "wing_left",
+  "from": [
+   14.28,
+   38.08,
+   8.72
+  ],
+  "to": [
+   15.72,
+   39.52,
+   9.66
+  ],
+  "origin": [
+   15.0,
+   38.8,
+   9.19
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar4_l",
+  "group": "wing_left",
+  "from": [
+   19.0,
+   39.37,
+   8.845
+  ],
+  "to": [
+   23.0447,
+   40.63,
+   9.465
+  ],
+  "origin": [
+   19.0,
+   40.0,
+   9.155
+  ],
+  "rot": [
+   0,
+   0,
+   -8.5308
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint4_l",
+  "group": "wing_left",
+  "from": [
+   18.28,
+   39.28,
+   8.795
+  ],
+  "to": [
+   19.72,
+   40.72,
+   9.735
+  ],
+  "origin": [
+   19.0,
+   40.0,
+   9.265
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar5_l",
+  "group": "wing_left",
+  "from": [
+   23.0,
+   38.81,
+   8.92
+  ],
+  "to": [
+   27.4407,
+   39.99,
+   9.54
+  ],
+  "origin": [
+   23.0,
+   39.4,
+   9.23
+  ],
+  "rot": [
+   0,
+   0,
+   -35.8377
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint5_l",
+  "group": "wing_left",
+  "from": [
+   22.28,
+   38.68,
+   8.87
+  ],
+  "to": [
+   23.72,
+   40.12,
+   9.81
+  ],
+  "origin": [
+   23.0,
+   39.4,
+   9.34
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar6_l",
+  "group": "wing_left",
+  "from": [
+   26.6,
+   36.25,
+   8.995
+  ],
+  "to": [
+   31.3707,
+   37.35,
+   9.615
+  ],
+  "origin": [
+   26.6,
+   36.8,
+   9.305
+  ],
+  "rot": [
+   0,
+   0,
+   -56.9761
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_hi",
+   "w": "g_dark",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint6_l",
+  "group": "wing_left",
+  "from": [
+   25.88,
+   36.08,
+   8.945
+  ],
+  "to": [
+   27.32,
+   37.52,
+   9.885
+  ],
+  "origin": [
+   26.6,
+   36.8,
+   9.415
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_claw_base_l",
+  "group": "wing_left",
+  "from": [
+   28.7,
+   32.05,
+   8.3
+  ],
+  "to": [
+   30.6,
+   33.35,
+   9.05
+  ],
+  "origin": [
+   29.65,
+   32.7,
+   8.675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "wing_claw",
+   "e": "g_plate",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_claw_tip_l",
+  "group": "wing_left",
+  "from": [
+   30.45,
+   32.3,
+   8.42
+  ],
+  "to": [
+   32.25,
+   32.92,
+   8.95
+  ],
+  "origin": [
+   31.35,
+   32.61,
+   8.685
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "gold_fin",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wf_p1_body_l",
+  "group": "wing_left",
+  "from": [
+   11.1,
+   17.95,
+   7.22
+  ],
+  "to": [
+   14.9,
+   37.55,
+   8.22
+  ],
+  "origin": [
+   13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   14
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p1_tip1_l",
+  "group": "wing_left",
+  "from": [
+   11.7,
+   13.35,
+   7.32
+  ],
+  "to": [
+   14.3,
+   18.07,
+   8.12
+  ],
+  "origin": [
+   13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   14
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p1_tip2_l",
+  "group": "wing_left",
+  "from": [
+   12.25,
+   10.15,
+   7.42
+  ],
+  "to": [
+   13.75,
+   13.4,
+   8.02
+  ],
+  "origin": [
+   13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   14
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_body_l",
+  "group": "wing_left",
+  "from": [
+   13.0,
+   18.15,
+   7.0
+  ],
+  "to": [
+   17.0,
+   38.75,
+   8.0
+  ],
+  "origin": [
+   15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   20
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_tip1_l",
+  "group": "wing_left",
+  "from": [
+   13.6,
+   13.55,
+   7.1
+  ],
+  "to": [
+   16.4,
+   18.27,
+   7.9
+  ],
+  "origin": [
+   15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   20
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_tip2_l",
+  "group": "wing_left",
+  "from": [
+   14.2,
+   10.15,
+   7.2
+  ],
+  "to": [
+   15.8,
+   13.6,
+   7.8
+  ],
+  "origin": [
+   15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   20
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_body_l",
+  "group": "wing_left",
+  "from": [
+   15.5,
+   19.75,
+   8.1
+  ],
+  "to": [
+   19.7,
+   39.75,
+   9.1
+  ],
+  "origin": [
+   17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   27
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_tip1_l",
+  "group": "wing_left",
+  "from": [
+   16.15,
+   15.35,
+   8.2
+  ],
+  "to": [
+   19.05,
+   19.87,
+   9.0
+  ],
+  "origin": [
+   17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   27
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_tip2_l",
+  "group": "wing_left",
+  "from": [
+   16.8,
+   12.15,
+   8.3
+  ],
+  "to": [
+   18.4,
+   15.4,
+   8.9
+  ],
+  "origin": [
+   17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   27
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_body_l",
+  "group": "wing_left",
+  "from": [
+   18.3,
+   22.75,
+   7.62
+  ],
+  "to": [
+   22.5,
+   40.15,
+   8.62
+  ],
+  "origin": [
+   20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   32
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_tip1_l",
+  "group": "wing_left",
+  "from": [
+   18.95,
+   18.55,
+   7.72
+  ],
+  "to": [
+   21.85,
+   22.87,
+   8.52
+  ],
+  "origin": [
+   20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   32
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_tip2_l",
+  "group": "wing_left",
+  "from": [
+   19.6,
+   15.35,
+   7.82
+  ],
+  "to": [
+   21.2,
+   18.6,
+   8.42
+  ],
+  "origin": [
+   20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   32
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_body_l",
+  "group": "wing_left",
+  "from": [
+   20.9,
+   24.9,
+   6.55
+  ],
+  "to": [
+   24.9,
+   39.5,
+   7.55
+  ],
+  "origin": [
+   22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   36
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_tip1_l",
+  "group": "wing_left",
+  "from": [
+   21.5,
+   20.9,
+   6.65
+  ],
+  "to": [
+   24.3,
+   25.02,
+   7.45
+  ],
+  "origin": [
+   22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   36
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_tip2_l",
+  "group": "wing_left",
+  "from": [
+   22.1,
+   17.9,
+   6.75
+  ],
+  "to": [
+   23.7,
+   20.95,
+   7.35
+  ],
+  "origin": [
+   22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   36
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_body_l",
+  "group": "wing_left",
+  "from": [
+   23.3,
+   25.95,
+   6.98
+  ],
+  "to": [
+   26.9,
+   37.55,
+   7.98
+  ],
+  "origin": [
+   25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   41
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_tip1_l",
+  "group": "wing_left",
+  "from": [
+   23.8,
+   22.35,
+   7.08
+  ],
+  "to": [
+   26.4,
+   26.07,
+   7.88
+  ],
+  "origin": [
+   25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   41
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_tip2_l",
+  "group": "wing_left",
+  "from": [
+   24.35,
+   19.55,
+   7.18
+  ],
+  "to": [
+   25.85,
+   22.4,
+   7.78
+  ],
+  "origin": [
+   25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   41
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_body_l",
+  "group": "wing_left",
+  "from": [
+   25.3,
+   27.45,
+   8.32
+  ],
+  "to": [
+   28.5,
+   35.05,
+   9.32
+  ],
+  "origin": [
+   26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   48
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_tip1_l",
+  "group": "wing_left",
+  "from": [
+   25.7,
+   24.45,
+   8.42
+  ],
+  "to": [
+   28.1,
+   27.57,
+   9.22
+  ],
+  "origin": [
+   26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   48
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_tip2_l",
+  "group": "wing_left",
+  "from": [
+   26.2,
+   21.85,
+   8.52
+  ],
+  "to": [
+   27.6,
+   24.5,
+   9.12
+  ],
+  "origin": [
+   26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   48
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_body_l",
+  "group": "wing_left",
+  "from": [
+   8.3,
+   18.2,
+   6.08
+  ],
+  "to": [
+   12.5,
+   34.7,
+   7.08
+  ],
+  "origin": [
+   10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   8
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_tip1_l",
+  "group": "wing_left",
+  "from": [
+   8.9,
+   14.4,
+   6.18
+  ],
+  "to": [
+   11.9,
+   18.32,
+   6.98
+  ],
+  "origin": [
+   10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   8
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_tip2_l",
+  "group": "wing_left",
+  "from": [
+   9.55,
+   11.8,
+   6.28
+  ],
+  "to": [
+   11.25,
+   14.45,
+   6.88
+  ],
+  "origin": [
+   10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   8
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_body_l",
+  "group": "wing_left",
+  "from": [
+   10.0,
+   19.4,
+   5.86
+  ],
+  "to": [
+   14.4,
+   36.4,
+   6.86
+  ],
+  "origin": [
+   12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   15
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_tip1_l",
+  "group": "wing_left",
+  "from": [
+   10.65,
+   15.6,
+   5.96
+  ],
+  "to": [
+   13.75,
+   19.52,
+   6.76
+  ],
+  "origin": [
+   12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   15
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_tip2_l",
+  "group": "wing_left",
+  "from": [
+   11.35,
+   13.0,
+   6.06
+  ],
+  "to": [
+   13.05,
+   15.65,
+   6.66
+  ],
+  "origin": [
+   12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   15
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_body_l",
+  "group": "wing_left",
+  "from": [
+   12.2,
+   21.3,
+   6.4
+  ],
+  "to": [
+   16.6,
+   37.8,
+   7.4
+  ],
+  "origin": [
+   14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   22
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_tip1_l",
+  "group": "wing_left",
+  "from": [
+   12.9,
+   17.7,
+   6.5
+  ],
+  "to": [
+   15.9,
+   21.42,
+   7.3
+  ],
+  "origin": [
+   14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   22
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_tip2_l",
+  "group": "wing_left",
+  "from": [
+   13.6,
+   15.3,
+   6.6
+  ],
+  "to": [
+   15.2,
+   17.75,
+   7.2
+  ],
+  "origin": [
+   14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   22
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_body_l",
+  "group": "wing_left",
+  "from": [
+   14.7,
+   23.8,
+   5.44
+  ],
+  "to": [
+   18.9,
+   38.8,
+   6.44
+  ],
+  "origin": [
+   16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   29
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_tip1_l",
+  "group": "wing_left",
+  "from": [
+   15.35,
+   20.4,
+   5.54
+  ],
+  "to": [
+   18.25,
+   23.92,
+   6.34
+  ],
+  "origin": [
+   16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   29
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_tip2_l",
+  "group": "wing_left",
+  "from": [
+   16.0,
+   18.1,
+   5.64
+  ],
+  "to": [
+   17.6,
+   20.45,
+   6.24
+  ],
+  "origin": [
+   16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   29
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_body_l",
+  "group": "wing_left",
+  "from": [
+   17.4,
+   26.4,
+   6.84
+  ],
+  "to": [
+   21.4,
+   39.4,
+   7.84
+  ],
+  "origin": [
+   19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   35
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_tip1_l",
+  "group": "wing_left",
+  "from": [
+   18.0,
+   23.2,
+   6.94
+  ],
+  "to": [
+   20.8,
+   26.52,
+   7.74
+  ],
+  "origin": [
+   19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   35
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_tip2_l",
+  "group": "wing_left",
+  "from": [
+   18.65,
+   21.0,
+   7.04
+  ],
+  "to": [
+   20.15,
+   23.25,
+   7.64
+  ],
+  "origin": [
+   19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   35
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_body_l",
+  "group": "wing_left",
+  "from": [
+   20.1,
+   28.8,
+   6.18
+  ],
+  "to": [
+   23.9,
+   39.2,
+   7.18
+  ],
+  "origin": [
+   22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   40
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_tip1_l",
+  "group": "wing_left",
+  "from": [
+   20.7,
+   25.8,
+   6.28
+  ],
+  "to": [
+   23.3,
+   28.92,
+   7.08
+  ],
+  "origin": [
+   22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   40
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_tip2_l",
+  "group": "wing_left",
+  "from": [
+   21.3,
+   23.7,
+   6.38
+  ],
+  "to": [
+   22.7,
+   25.85,
+   6.98
+  ],
+  "origin": [
+   22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   40
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_body_l",
+  "group": "wing_left",
+  "from": [
+   22.5,
+   30.0,
+   6.62
+  ],
+  "to": [
+   25.9,
+   38.0,
+   7.62
+  ],
+  "origin": [
+   24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   45
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_tip1_l",
+  "group": "wing_left",
+  "from": [
+   23.0,
+   27.4,
+   6.72
+  ],
+  "to": [
+   25.4,
+   30.12,
+   7.52
+  ],
+  "origin": [
+   24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   45
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_tip2_l",
+  "group": "wing_left",
+  "from": [
+   23.55,
+   25.4,
+   6.82
+  ],
+  "to": [
+   24.85,
+   27.45,
+   7.42
+  ],
+  "origin": [
+   24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   45
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c1_body_l",
+  "group": "wing_left",
+  "from": [
+   7.1,
+   23.3,
+   4.7
+  ],
+  "to": [
+   11.7,
+   33.5,
+   5.7
+  ],
+  "origin": [
+   9.4,
+   33.5,
+   5.2
+  ],
+  "rot": [
+   0,
+   0,
+   4
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c1_tip1_l",
+  "group": "wing_left",
+  "from": [
+   7.8,
+   20.5,
+   4.8
+  ],
+  "to": [
+   11.0,
+   23.42,
+   5.6
+  ],
+  "origin": [
+   9.4,
+   33.5,
+   5.2
+  ],
+  "rot": [
+   0,
+   0,
+   4
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c2_body_l",
+  "group": "wing_left",
+  "from": [
+   8.4,
+   23.8,
+   4.48
+  ],
+  "to": [
+   13.2,
+   35.3,
+   5.48
+  ],
+  "origin": [
+   10.8,
+   35.3,
+   4.98
+  ],
+  "rot": [
+   0,
+   0,
+   9
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c2_tip1_l",
+  "group": "wing_left",
+  "from": [
+   9.15,
+   20.9,
+   4.58
+  ],
+  "to": [
+   12.45,
+   23.92,
+   5.38
+  ],
+  "origin": [
+   10.8,
+   35.3,
+   4.98
+  ],
+  "rot": [
+   0,
+   0,
+   9
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c3_body_l",
+  "group": "wing_left",
+  "from": [
+   10.0,
+   25.9,
+   4.84
+  ],
+  "to": [
+   14.8,
+   36.9,
+   5.84
+  ],
+  "origin": [
+   12.4,
+   36.9,
+   5.34
+  ],
+  "rot": [
+   0,
+   0,
+   15
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c3_tip1_l",
+  "group": "wing_left",
+  "from": [
+   10.75,
+   23.1,
+   4.94
+  ],
+  "to": [
+   14.05,
+   26.02,
+   5.74
+  ],
+  "origin": [
+   12.4,
+   36.9,
+   5.34
+  ],
+  "rot": [
+   0,
+   0,
+   15
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c4_body_l",
+  "group": "wing_left",
+  "from": [
+   12.1,
+   28.1,
+   4.4
+  ],
+  "to": [
+   16.7,
+   38.1,
+   5.4
+  ],
+  "origin": [
+   14.4,
+   38.1,
+   4.9
+  ],
+  "rot": [
+   0,
+   0,
+   21
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c4_tip1_l",
+  "group": "wing_left",
+  "from": [
+   12.85,
+   25.5,
+   4.5
+  ],
+  "to": [
+   15.95,
+   28.22,
+   5.3
+  ],
+  "origin": [
+   14.4,
+   38.1,
+   4.9
+  ],
+  "rot": [
+   0,
+   0,
+   21
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c5_body_l",
+  "group": "wing_left",
+  "from": [
+   14.4,
+   30.4,
+   5.16
+  ],
+  "to": [
+   18.8,
+   38.9,
+   6.16
+  ],
+  "origin": [
+   16.6,
+   38.9,
+   5.66
+  ],
+  "rot": [
+   0,
+   0,
+   27
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c5_tip1_l",
+  "group": "wing_left",
+  "from": [
+   15.15,
+   28.0,
+   5.26
+  ],
+  "to": [
+   18.05,
+   30.52,
+   6.06
+  ],
+  "origin": [
+   16.6,
+   38.9,
+   5.66
+  ],
+  "rot": [
+   0,
+   0,
+   27
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c6_body_l",
+  "group": "wing_left",
+  "from": [
+   16.9,
+   32.3,
+   4.62
+  ],
+  "to": [
+   20.9,
+   39.3,
+   5.62
+  ],
+  "origin": [
+   18.9,
+   39.3,
+   5.12
+  ],
+  "rot": [
+   0,
+   0,
+   33
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c6_tip1_l",
+  "group": "wing_left",
+  "from": [
+   17.55,
+   30.1,
+   4.72
+  ],
+  "to": [
+   20.25,
+   32.42,
+   5.52
+  ],
+  "origin": [
+   18.9,
+   39.3,
+   5.12
+  ],
+  "rot": [
+   0,
+   0,
+   33
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c7_body_l",
+  "group": "wing_left",
+  "from": [
+   19.2,
+   33.5,
+   4.96
+  ],
+  "to": [
+   22.8,
+   39.1,
+   5.96
+  ],
+  "origin": [
+   21.0,
+   39.1,
+   5.46
+  ],
+  "rot": [
+   0,
+   0,
+   39
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c7_tip1_l",
+  "group": "wing_left",
+  "from": [
+   19.8,
+   31.5,
+   5.06
+  ],
+  "to": [
+   22.2,
+   33.62,
+   5.86
+  ],
+  "origin": [
+   21.0,
+   39.1,
+   5.46
+  ],
+  "rot": [
+   0,
+   0,
+   39
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wing_root_mount_r",
+  "group": "wing_right",
+  "from": [
+   -10.3,
+   29.1,
+   4.3
+  ],
+  "to": [
+   -6.1,
+   32.9,
+   6.25
+  ],
+  "origin": [
+   -8.2,
+   31.0,
+   5.275
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "w_sh",
+   "s": "wing_root",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_root_crest_r",
+  "group": "wing_right",
+  "from": [
+   -9.5,
+   30.1,
+   6.2
+  ],
+  "to": [
+   -7.1,
+   32.1,
+   6.95
+  ],
+  "origin": [
+   -8.3,
+   31.1,
+   6.575
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "gem_small",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_root_band_r",
+  "group": "wing_right",
+  "from": [
+   -10.15,
+   31.3,
+   4.2
+  ],
+  "to": [
+   -6.25,
+   32.35,
+   6.38
+  ],
+  "origin": [
+   -8.2,
+   31.825,
+   5.29
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_dark",
+   "s": "g_plate",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar1_r",
+  "group": "wing_right",
+  "from": [
+   -13.3607,
+   31.85,
+   8.62
+  ],
+  "to": [
+   -8.8,
+   33.35,
+   9.24
+  ],
+  "origin": [
+   -8.8,
+   32.6,
+   8.93
+  ],
+  "rot": [
+   0,
+   0,
+   -52.125
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar2_r",
+  "group": "wing_right",
+  "from": [
+   -15.8802,
+   35.49,
+   8.695
+  ],
+  "to": [
+   -11.6,
+   36.91,
+   9.315
+  ],
+  "origin": [
+   -11.6,
+   36.2,
+   9.005
+  ],
+  "rot": [
+   0,
+   0,
+   -37.4054
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint2_r",
+  "group": "wing_right",
+  "from": [
+   -12.32,
+   35.48,
+   8.645
+  ],
+  "to": [
+   -10.88,
+   36.92,
+   9.585
+  ],
+  "origin": [
+   -11.6,
+   36.2,
+   9.115
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar3_r",
+  "group": "wing_right",
+  "from": [
+   -19.1761,
+   38.13,
+   8.77
+  ],
+  "to": [
+   -15.0,
+   39.47,
+   9.39
+  ],
+  "origin": [
+   -15.0,
+   38.8,
+   9.08
+  ],
+  "rot": [
+   0,
+   0,
+   -16.6992
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint3_r",
+  "group": "wing_right",
+  "from": [
+   -15.72,
+   38.08,
+   8.72
+  ],
+  "to": [
+   -14.28,
+   39.52,
+   9.66
+  ],
+  "origin": [
+   -15.0,
+   38.8,
+   9.19
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar4_r",
+  "group": "wing_right",
+  "from": [
+   -23.0447,
+   39.37,
+   8.845
+  ],
+  "to": [
+   -19.0,
+   40.63,
+   9.465
+  ],
+  "origin": [
+   -19.0,
+   40.0,
+   9.155
+  ],
+  "rot": [
+   0,
+   0,
+   8.5308
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint4_r",
+  "group": "wing_right",
+  "from": [
+   -19.72,
+   39.28,
+   8.795
+  ],
+  "to": [
+   -18.28,
+   40.72,
+   9.735
+  ],
+  "origin": [
+   -19.0,
+   40.0,
+   9.265
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar5_r",
+  "group": "wing_right",
+  "from": [
+   -27.4407,
+   38.81,
+   8.92
+  ],
+  "to": [
+   -23.0,
+   39.99,
+   9.54
+  ],
+  "origin": [
+   -23.0,
+   39.4,
+   9.23
+  ],
+  "rot": [
+   0,
+   0,
+   35.8377
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint5_r",
+  "group": "wing_right",
+  "from": [
+   -23.72,
+   38.68,
+   8.87
+  ],
+  "to": [
+   -22.28,
+   40.12,
+   9.81
+  ],
+  "origin": [
+   -23.0,
+   39.4,
+   9.34
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_spar6_r",
+  "group": "wing_right",
+  "from": [
+   -31.3707,
+   36.25,
+   8.995
+  ],
+  "to": [
+   -26.6,
+   37.35,
+   9.615
+  ],
+  "origin": [
+   -26.6,
+   36.8,
+   9.305
+  ],
+  "rot": [
+   0,
+   0,
+   56.9761
+  ],
+  "faces": {
+   "n": "w_hi",
+   "s": "wing_arm_plate",
+   "e": "g_dark",
+   "w": "g_hi",
+   "u": "w_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_joint6_r",
+  "group": "wing_right",
+  "from": [
+   -27.32,
+   36.08,
+   8.945
+  ],
+  "to": [
+   -25.88,
+   37.52,
+   9.885
+  ],
+  "origin": [
+   -26.6,
+   36.8,
+   9.415
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "g_plate",
+   "e": "g_plate",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_claw_base_r",
+  "group": "wing_right",
+  "from": [
+   -30.6,
+   32.05,
+   8.3
+  ],
+  "to": [
+   -28.7,
+   33.35,
+   9.05
+  ],
+  "origin": [
+   -29.65,
+   32.7,
+   8.675
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "wing_claw",
+   "e": "g_dark",
+   "w": "g_plate",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wing_claw_tip_r",
+  "group": "wing_right",
+  "from": [
+   -32.25,
+   32.3,
+   8.42
+  ],
+  "to": [
+   -30.45,
+   32.92,
+   8.95
+  ],
+  "origin": [
+   -31.35,
+   32.61,
+   8.685
+  ],
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "faces": {
+   "n": "g_plate",
+   "s": "gold_fin",
+   "e": "g_dark",
+   "w": "g_dark",
+   "u": "g_hi",
+   "d": "g_dark"
+  }
+ },
+ {
+  "name": "wf_p1_body_r",
+  "group": "wing_right",
+  "from": [
+   -14.9,
+   17.95,
+   7.22
+  ],
+  "to": [
+   -11.1,
+   37.55,
+   8.22
+  ],
+  "origin": [
+   -13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   -14
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p1_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -14.3,
+   13.35,
+   7.32
+  ],
+  "to": [
+   -11.7,
+   18.07,
+   8.12
+  ],
+  "origin": [
+   -13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   -14
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p1_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -13.75,
+   10.15,
+   7.42
+  ],
+  "to": [
+   -12.25,
+   13.4,
+   8.02
+  ],
+  "origin": [
+   -13.0,
+   37.55,
+   7.72
+  ],
+  "rot": [
+   0,
+   0,
+   -14
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_body_r",
+  "group": "wing_right",
+  "from": [
+   -17.0,
+   18.15,
+   7.0
+  ],
+  "to": [
+   -13.0,
+   38.75,
+   8.0
+  ],
+  "origin": [
+   -15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   -20
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -16.4,
+   13.55,
+   7.1
+  ],
+  "to": [
+   -13.6,
+   18.27,
+   7.9
+  ],
+  "origin": [
+   -15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   -20
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p2_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -15.8,
+   10.15,
+   7.2
+  ],
+  "to": [
+   -14.2,
+   13.6,
+   7.8
+  ],
+  "origin": [
+   -15.0,
+   38.75,
+   7.5
+  ],
+  "rot": [
+   0,
+   0,
+   -20
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_body_r",
+  "group": "wing_right",
+  "from": [
+   -19.7,
+   19.75,
+   8.1
+  ],
+  "to": [
+   -15.5,
+   39.75,
+   9.1
+  ],
+  "origin": [
+   -17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   -27
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -19.05,
+   15.35,
+   8.2
+  ],
+  "to": [
+   -16.15,
+   19.87,
+   9.0
+  ],
+  "origin": [
+   -17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   -27
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p3_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -18.4,
+   12.15,
+   8.3
+  ],
+  "to": [
+   -16.8,
+   15.4,
+   8.9
+  ],
+  "origin": [
+   -17.6,
+   39.75,
+   8.6
+  ],
+  "rot": [
+   0,
+   0,
+   -27
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_body_r",
+  "group": "wing_right",
+  "from": [
+   -22.5,
+   22.75,
+   7.62
+  ],
+  "to": [
+   -18.3,
+   40.15,
+   8.62
+  ],
+  "origin": [
+   -20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   -32
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -21.85,
+   18.55,
+   7.72
+  ],
+  "to": [
+   -18.95,
+   22.87,
+   8.52
+  ],
+  "origin": [
+   -20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   -32
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p4_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -21.2,
+   15.35,
+   7.82
+  ],
+  "to": [
+   -19.6,
+   18.6,
+   8.42
+  ],
+  "origin": [
+   -20.4,
+   40.15,
+   8.12
+  ],
+  "rot": [
+   0,
+   0,
+   -32
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_body_r",
+  "group": "wing_right",
+  "from": [
+   -24.9,
+   24.9,
+   6.55
+  ],
+  "to": [
+   -20.9,
+   39.5,
+   7.55
+  ],
+  "origin": [
+   -22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   -36
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -24.3,
+   20.9,
+   6.65
+  ],
+  "to": [
+   -21.5,
+   25.02,
+   7.45
+  ],
+  "origin": [
+   -22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   -36
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p5_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -23.7,
+   17.9,
+   6.75
+  ],
+  "to": [
+   -22.1,
+   20.95,
+   7.35
+  ],
+  "origin": [
+   -22.9,
+   39.5,
+   7.05
+  ],
+  "rot": [
+   0,
+   0,
+   -36
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_body_r",
+  "group": "wing_right",
+  "from": [
+   -26.9,
+   25.95,
+   6.98
+  ],
+  "to": [
+   -23.3,
+   37.55,
+   7.98
+  ],
+  "origin": [
+   -25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   -41
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -26.4,
+   22.35,
+   7.08
+  ],
+  "to": [
+   -23.8,
+   26.07,
+   7.88
+  ],
+  "origin": [
+   -25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   -41
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p6_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -25.85,
+   19.55,
+   7.18
+  ],
+  "to": [
+   -24.35,
+   22.4,
+   7.78
+  ],
+  "origin": [
+   -25.1,
+   37.55,
+   7.48
+  ],
+  "rot": [
+   0,
+   0,
+   -41
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_body_r",
+  "group": "wing_right",
+  "from": [
+   -28.5,
+   27.45,
+   8.32
+  ],
+  "to": [
+   -25.3,
+   35.05,
+   9.32
+  ],
+  "origin": [
+   -26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   -48
+  ],
+  "faces": {
+   "n": "feather_long_body",
+   "s": "feather_long_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -28.1,
+   24.45,
+   8.42
+  ],
+  "to": [
+   -25.7,
+   27.57,
+   9.22
+  ],
+  "origin": [
+   -26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   -48
+  ],
+  "faces": {
+   "n": "feather_long_tip1",
+   "s": "feather_long_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_p7_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -27.6,
+   21.85,
+   8.52
+  ],
+  "to": [
+   -26.2,
+   24.5,
+   9.12
+  ],
+  "origin": [
+   -26.9,
+   35.05,
+   8.82
+  ],
+  "rot": [
+   0,
+   0,
+   -48
+  ],
+  "faces": {
+   "n": "feather_long_tip2",
+   "s": "feather_long_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_body_r",
+  "group": "wing_right",
+  "from": [
+   -12.5,
+   18.2,
+   6.08
+  ],
+  "to": [
+   -8.3,
+   34.7,
+   7.08
+  ],
+  "origin": [
+   -10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   -8
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -11.9,
+   14.4,
+   6.18
+  ],
+  "to": [
+   -8.9,
+   18.32,
+   6.98
+  ],
+  "origin": [
+   -10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   -8
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s1_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -11.25,
+   11.8,
+   6.28
+  ],
+  "to": [
+   -9.55,
+   14.45,
+   6.88
+  ],
+  "origin": [
+   -10.4,
+   34.7,
+   6.58
+  ],
+  "rot": [
+   0,
+   0,
+   -8
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_body_r",
+  "group": "wing_right",
+  "from": [
+   -14.4,
+   19.4,
+   5.86
+  ],
+  "to": [
+   -10.0,
+   36.4,
+   6.86
+  ],
+  "origin": [
+   -12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   -15
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -13.75,
+   15.6,
+   5.96
+  ],
+  "to": [
+   -10.65,
+   19.52,
+   6.76
+  ],
+  "origin": [
+   -12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   -15
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s2_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -13.05,
+   13.0,
+   6.06
+  ],
+  "to": [
+   -11.35,
+   15.65,
+   6.66
+  ],
+  "origin": [
+   -12.2,
+   36.4,
+   6.36
+  ],
+  "rot": [
+   0,
+   0,
+   -15
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_body_r",
+  "group": "wing_right",
+  "from": [
+   -16.6,
+   21.3,
+   6.4
+  ],
+  "to": [
+   -12.2,
+   37.8,
+   7.4
+  ],
+  "origin": [
+   -14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   -22
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -15.9,
+   17.7,
+   6.5
+  ],
+  "to": [
+   -12.9,
+   21.42,
+   7.3
+  ],
+  "origin": [
+   -14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   -22
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s3_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -15.2,
+   15.3,
+   6.6
+  ],
+  "to": [
+   -13.6,
+   17.75,
+   7.2
+  ],
+  "origin": [
+   -14.4,
+   37.8,
+   6.9
+  ],
+  "rot": [
+   0,
+   0,
+   -22
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_body_r",
+  "group": "wing_right",
+  "from": [
+   -18.9,
+   23.8,
+   5.44
+  ],
+  "to": [
+   -14.7,
+   38.8,
+   6.44
+  ],
+  "origin": [
+   -16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   -29
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -18.25,
+   20.4,
+   5.54
+  ],
+  "to": [
+   -15.35,
+   23.92,
+   6.34
+  ],
+  "origin": [
+   -16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   -29
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s4_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -17.6,
+   18.1,
+   5.64
+  ],
+  "to": [
+   -16.0,
+   20.45,
+   6.24
+  ],
+  "origin": [
+   -16.8,
+   38.8,
+   5.94
+  ],
+  "rot": [
+   0,
+   0,
+   -29
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_body_r",
+  "group": "wing_right",
+  "from": [
+   -21.4,
+   26.4,
+   6.84
+  ],
+  "to": [
+   -17.4,
+   39.4,
+   7.84
+  ],
+  "origin": [
+   -19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   -35
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -20.8,
+   23.2,
+   6.94
+  ],
+  "to": [
+   -18.0,
+   26.52,
+   7.74
+  ],
+  "origin": [
+   -19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   -35
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s5_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -20.15,
+   21.0,
+   7.04
+  ],
+  "to": [
+   -18.65,
+   23.25,
+   7.64
+  ],
+  "origin": [
+   -19.4,
+   39.4,
+   7.34
+  ],
+  "rot": [
+   0,
+   0,
+   -35
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_body_r",
+  "group": "wing_right",
+  "from": [
+   -23.9,
+   28.8,
+   6.18
+  ],
+  "to": [
+   -20.1,
+   39.2,
+   7.18
+  ],
+  "origin": [
+   -22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   -40
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -23.3,
+   25.8,
+   6.28
+  ],
+  "to": [
+   -20.7,
+   28.92,
+   7.08
+  ],
+  "origin": [
+   -22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   -40
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s6_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -22.7,
+   23.7,
+   6.38
+  ],
+  "to": [
+   -21.3,
+   25.85,
+   6.98
+  ],
+  "origin": [
+   -22.0,
+   39.2,
+   6.68
+  ],
+  "rot": [
+   0,
+   0,
+   -40
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_body_r",
+  "group": "wing_right",
+  "from": [
+   -25.9,
+   30.0,
+   6.62
+  ],
+  "to": [
+   -22.5,
+   38.0,
+   7.62
+  ],
+  "origin": [
+   -24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   -45
+  ],
+  "faces": {
+   "n": "feather_mid_body",
+   "s": "feather_mid_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -25.4,
+   27.4,
+   6.72
+  ],
+  "to": [
+   -23.0,
+   30.12,
+   7.52
+  ],
+  "origin": [
+   -24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   -45
+  ],
+  "faces": {
+   "n": "feather_mid_tip1",
+   "s": "feather_mid_tip1",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_s7_tip2_r",
+  "group": "wing_right",
+  "from": [
+   -24.85,
+   25.4,
+   6.82
+  ],
+  "to": [
+   -23.55,
+   27.45,
+   7.42
+  ],
+  "origin": [
+   -24.2,
+   38.0,
+   7.12
+  ],
+  "rot": [
+   0,
+   0,
+   -45
+  ],
+  "faces": {
+   "n": "feather_mid_tip2",
+   "s": "feather_mid_tip2",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c1_body_r",
+  "group": "wing_right",
+  "from": [
+   -11.7,
+   23.3,
+   4.7
+  ],
+  "to": [
+   -7.1,
+   33.5,
+   5.7
+  ],
+  "origin": [
+   -9.4,
+   33.5,
+   5.2
+  ],
+  "rot": [
+   0,
+   0,
+   -4
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c1_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -11.0,
+   20.5,
+   4.8
+  ],
+  "to": [
+   -7.8,
+   23.42,
+   5.6
+  ],
+  "origin": [
+   -9.4,
+   33.5,
+   5.2
+  ],
+  "rot": [
+   0,
+   0,
+   -4
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c2_body_r",
+  "group": "wing_right",
+  "from": [
+   -13.2,
+   23.8,
+   4.48
+  ],
+  "to": [
+   -8.4,
+   35.3,
+   5.48
+  ],
+  "origin": [
+   -10.8,
+   35.3,
+   4.98
+  ],
+  "rot": [
+   0,
+   0,
+   -9
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c2_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -12.45,
+   20.9,
+   4.58
+  ],
+  "to": [
+   -9.15,
+   23.92,
+   5.38
+  ],
+  "origin": [
+   -10.8,
+   35.3,
+   4.98
+  ],
+  "rot": [
+   0,
+   0,
+   -9
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c3_body_r",
+  "group": "wing_right",
+  "from": [
+   -14.8,
+   25.9,
+   4.84
+  ],
+  "to": [
+   -10.0,
+   36.9,
+   5.84
+  ],
+  "origin": [
+   -12.4,
+   36.9,
+   5.34
+  ],
+  "rot": [
+   0,
+   0,
+   -15
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c3_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -14.05,
+   23.1,
+   4.94
+  ],
+  "to": [
+   -10.75,
+   26.02,
+   5.74
+  ],
+  "origin": [
+   -12.4,
+   36.9,
+   5.34
+  ],
+  "rot": [
+   0,
+   0,
+   -15
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c4_body_r",
+  "group": "wing_right",
+  "from": [
+   -16.7,
+   28.1,
+   4.4
+  ],
+  "to": [
+   -12.1,
+   38.1,
+   5.4
+  ],
+  "origin": [
+   -14.4,
+   38.1,
+   4.9
+  ],
+  "rot": [
+   0,
+   0,
+   -21
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c4_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -15.95,
+   25.5,
+   4.5
+  ],
+  "to": [
+   -12.85,
+   28.22,
+   5.3
+  ],
+  "origin": [
+   -14.4,
+   38.1,
+   4.9
+  ],
+  "rot": [
+   0,
+   0,
+   -21
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c5_body_r",
+  "group": "wing_right",
+  "from": [
+   -18.8,
+   30.4,
+   5.16
+  ],
+  "to": [
+   -14.4,
+   38.9,
+   6.16
+  ],
+  "origin": [
+   -16.6,
+   38.9,
+   5.66
+  ],
+  "rot": [
+   0,
+   0,
+   -27
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c5_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -18.05,
+   28.0,
+   5.26
+  ],
+  "to": [
+   -15.15,
+   30.52,
+   6.06
+  ],
+  "origin": [
+   -16.6,
+   38.9,
+   5.66
+  ],
+  "rot": [
+   0,
+   0,
+   -27
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c6_body_r",
+  "group": "wing_right",
+  "from": [
+   -20.9,
+   32.3,
+   4.62
+  ],
+  "to": [
+   -16.9,
+   39.3,
+   5.62
+  ],
+  "origin": [
+   -18.9,
+   39.3,
+   5.12
+  ],
+  "rot": [
+   0,
+   0,
+   -33
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c6_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -20.25,
+   30.1,
+   4.72
+  ],
+  "to": [
+   -17.55,
+   32.42,
+   5.52
+  ],
+  "origin": [
+   -18.9,
+   39.3,
+   5.12
+  ],
+  "rot": [
+   0,
+   0,
+   -33
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c7_body_r",
+  "group": "wing_right",
+  "from": [
+   -22.8,
+   33.5,
+   4.96
+  ],
+  "to": [
+   -19.2,
+   39.1,
+   5.96
+  ],
+  "origin": [
+   -21.0,
+   39.1,
+   5.46
+  ],
+  "rot": [
+   0,
+   0,
+   -39
+  ],
+  "faces": {
+   "n": "feather_short_body",
+   "s": "feather_short_body",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ },
+ {
+  "name": "wf_c7_tip1_r",
+  "group": "wing_right",
+  "from": [
+   -22.2,
+   31.5,
+   5.06
+  ],
+  "to": [
+   -19.8,
+   33.62,
+   5.86
+  ],
+  "origin": [
+   -21.0,
+   39.1,
+   5.46
+  ],
+  "rot": [
+   0,
+   0,
+   -39
+  ],
+  "faces": {
+   "n": "feather_short_tip",
+   "s": "feather_short_tip",
+   "e": "feather_edge",
+   "w": "feather_edge",
+   "u": "feather_edge",
+   "d": "feather_edge"
+  }
+ }
+]

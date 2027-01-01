@@ -1,0 +1,3 @@
+Model base: user-provided geometry JSON posted in the conversation (named seraphim_phase1_v7.geo.json but confirmed by the user as V9 content).
+This test package keeps the non-equipment character geometry and removes the equipment-related bones from the runtime geometry.
+Root bone name retained as Seraphim_Phase1_V6 because that is the identifier in the supplied geometry.

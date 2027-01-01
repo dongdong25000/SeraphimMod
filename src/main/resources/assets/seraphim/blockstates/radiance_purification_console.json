@@ -1,0 +1,68 @@
+{
+ "variants": {
+  "facing=north,stage=0": {
+   "model": "seraphim:block/radiance/extinguished",
+   "y": 0
+  },
+  "facing=north,stage=1": {
+   "model": "seraphim:block/radiance/faint_flicker",
+   "y": 0
+  },
+  "facing=north,stage=2": {
+   "model": "seraphim:block/radiance/dim",
+   "y": 0
+  },
+  "facing=north,stage=3": {
+   "model": "seraphim:block/radiance/fully_bloomed",
+   "y": 0
+  },
+  "facing=east,stage=0": {
+   "model": "seraphim:block/radiance/extinguished",
+   "y": 90
+  },
+  "facing=east,stage=1": {
+   "model": "seraphim:block/radiance/faint_flicker",
+   "y": 90
+  },
+  "facing=east,stage=2": {
+   "model": "seraphim:block/radiance/dim",
+   "y": 90
+  },
+  "facing=east,stage=3": {
+   "model": "seraphim:block/radiance/fully_bloomed",
+   "y": 90
+  },
+  "facing=south,stage=0": {
+   "model": "seraphim:block/radiance/extinguished",
+   "y": 180
+  },
+  "facing=south,stage=1": {
+   "model": "seraphim:block/radiance/faint_flicker",
+   "y": 180
+  },
+  "facing=south,stage=2": {
+   "model": "seraphim:block/radiance/dim",
+   "y": 180
+  },
+  "facing=south,stage=3": {
+   "model": "seraphim:block/radiance/fully_bloomed",
+   "y": 180
+  },
+  "facing=west,stage=0": {
+   "model": "seraphim:block/radiance/extinguished",
+   "y": 270
+  },
+  "facing=west,stage=1": {
+   "model": "seraphim:block/radiance/faint_flicker",
+   "y": 270
+  },
+  "facing=west,stage=2": {
+   "model": "seraphim:block/radiance/dim",
+   "y": 270
+  },
+  "facing=west,stage=3": {
+   "model": "seraphim:block/radiance/fully_bloomed",
+   "y": 270
+  }
+ }
+}

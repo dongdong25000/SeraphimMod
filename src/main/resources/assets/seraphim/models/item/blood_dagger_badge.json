@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "seraphim:item/blood_dagger_badge"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "seraphim:rain_off": 0.5
+      },
+      "model": "seraphim:item/blood_dagger_badge_off"
+    }
+  ]
+}

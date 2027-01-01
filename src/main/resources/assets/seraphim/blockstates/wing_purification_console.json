@@ -1,0 +1,68 @@
+{
+ "variants": {
+  "facing=north,stage=0": {
+   "model": "seraphim:block/wing/damaged",
+   "y": 0
+  },
+  "facing=north,stage=1": {
+   "model": "seraphim:block/wing/closed",
+   "y": 0
+  },
+  "facing=north,stage=2": {
+   "model": "seraphim:block/wing/half_open",
+   "y": 0
+  },
+  "facing=north,stage=3": {
+   "model": "seraphim:block/wing/fully_open",
+   "y": 0
+  },
+  "facing=east,stage=0": {
+   "model": "seraphim:block/wing/damaged",
+   "y": 90
+  },
+  "facing=east,stage=1": {
+   "model": "seraphim:block/wing/closed",
+   "y": 90
+  },
+  "facing=east,stage=2": {
+   "model": "seraphim:block/wing/half_open",
+   "y": 90
+  },
+  "facing=east,stage=3": {
+   "model": "seraphim:block/wing/fully_open",
+   "y": 90
+  },
+  "facing=south,stage=0": {
+   "model": "seraphim:block/wing/damaged",
+   "y": 180
+  },
+  "facing=south,stage=1": {
+   "model": "seraphim:block/wing/closed",
+   "y": 180
+  },
+  "facing=south,stage=2": {
+   "model": "seraphim:block/wing/half_open",
+   "y": 180
+  },
+  "facing=south,stage=3": {
+   "model": "seraphim:block/wing/fully_open",
+   "y": 180
+  },
+  "facing=west,stage=0": {
+   "model": "seraphim:block/wing/damaged",
+   "y": 270
+  },
+  "facing=west,stage=1": {
+   "model": "seraphim:block/wing/closed",
+   "y": 270
+  },
+  "facing=west,stage=2": {
+   "model": "seraphim:block/wing/half_open",
+   "y": 270
+  },
+  "facing=west,stage=3": {
+   "model": "seraphim:block/wing/fully_open",
+   "y": 270
+  }
+ }
+}

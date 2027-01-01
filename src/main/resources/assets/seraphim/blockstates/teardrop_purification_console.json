@@ -1,0 +1,68 @@
+{
+ "variants": {
+  "facing=north,stage=0": {
+   "model": "seraphim:block/teardrop/polluted",
+   "y": 0
+  },
+  "facing=north,stage=1": {
+   "model": "seraphim:block/teardrop/cracked",
+   "y": 0
+  },
+  "facing=north,stage=2": {
+   "model": "seraphim:block/teardrop/half_purified",
+   "y": 0
+  },
+  "facing=north,stage=3": {
+   "model": "seraphim:block/teardrop/pure",
+   "y": 0
+  },
+  "facing=east,stage=0": {
+   "model": "seraphim:block/teardrop/polluted",
+   "y": 90
+  },
+  "facing=east,stage=1": {
+   "model": "seraphim:block/teardrop/cracked",
+   "y": 90
+  },
+  "facing=east,stage=2": {
+   "model": "seraphim:block/teardrop/half_purified",
+   "y": 90
+  },
+  "facing=east,stage=3": {
+   "model": "seraphim:block/teardrop/pure",
+   "y": 90
+  },
+  "facing=south,stage=0": {
+   "model": "seraphim:block/teardrop/polluted",
+   "y": 180
+  },
+  "facing=south,stage=1": {
+   "model": "seraphim:block/teardrop/cracked",
+   "y": 180
+  },
+  "facing=south,stage=2": {
+   "model": "seraphim:block/teardrop/half_purified",
+   "y": 180
+  },
+  "facing=south,stage=3": {
+   "model": "seraphim:block/teardrop/pure",
+   "y": 180
+  },
+  "facing=west,stage=0": {
+   "model": "seraphim:block/teardrop/polluted",
+   "y": 270
+  },
+  "facing=west,stage=1": {
+   "model": "seraphim:block/teardrop/cracked",
+   "y": 270
+  },
+  "facing=west,stage=2": {
+   "model": "seraphim:block/teardrop/half_purified",
+   "y": 270
+  },
+  "facing=west,stage=3": {
+   "model": "seraphim:block/teardrop/pure",
+   "y": 270
+  }
+ }
+}

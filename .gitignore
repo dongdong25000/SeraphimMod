@@ -1,0 +1,21 @@
+# Gradle / build outputs
+.gradle/
+build/
+!.tools/
+.tools/
+out/
+
+# IDE
+.idea/
+*.iml
+
+# Runtime / dev scratch
+run/
+runs/
+net/
+logs/
+*.log
+
+# Local dev notes
+PROJECT_CONTEXT.md
+QA_REPORT.json

@@ -1,0 +1,302 @@
+{
+  "seraphim_walk": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:base/seraphim_walk",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.seraphim_walk"
+  },
+  "seraphim_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:base/seraphim_hurt",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.seraphim_hurt"
+  },
+  "seraphim_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:base/seraphim_death",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.seraphim_death"
+  },
+  "armor_shatter": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:base/armor_shatter",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.armor_shatter"
+  },
+  "solar_charge": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:solar/solar_charge",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.solar_charge"
+  },
+  "solar_release": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:solar/solar_release",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.solar_release"
+  },
+  "solar_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:solar/solar_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.solar_impact"
+  },
+  "blood_charge": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:blood/blood_charge",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.blood_charge"
+  },
+  "blood_release": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:blood/blood_release",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.blood_release"
+  },
+  "blood_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:blood/blood_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.blood_impact"
+  },
+  "wing_spread": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:divine/wing_spread",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.wing_spread"
+  },
+  "divine_charge": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:divine/divine_charge",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.divine_charge"
+  },
+  "divine_shockwave": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:divine/divine_shockwave",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.divine_shockwave"
+  },
+  "divine_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:divine/divine_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.divine_impact"
+  },
+  "lion_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:divine/lion_roar",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.lion_roar"
+  },
+  "three_head_charge": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/three_head_charge",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.three_head_charge"
+  },
+  "golden_beam": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/golden_beam",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.golden_beam"
+  },
+  "holy_beam": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/holy_beam",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.holy_beam"
+  },
+  "crimson_beam": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/crimson_beam",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.crimson_beam"
+  },
+  "golden_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/golden_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.golden_impact"
+  },
+  "holy_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/holy_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.holy_impact"
+  },
+  "crimson_impact": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:three_head/crimson_impact",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.crimson_impact"
+  },
+  "celestial_paladin_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:paladin/celestial_paladin_hurt",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.celestial_paladin_hurt"
+  },
+  "celestial_paladin_attack": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:paladin/celestial_paladin_attack",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.celestial_paladin_attack"
+  },
+  "celestial_paladin_death": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:paladin/celestial_paladin_death",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.celestial_paladin_death"
+  },
+  "celestial_paladin_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "seraphim:paladin/celestial_paladin_roar",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.seraphim.celestial_paladin_roar"
+  },
+  "boss_music_divine_descent": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "seraphim:music/divine_descent",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.seraphim.boss_music_divine_descent"
+  },
+  "boss_music_battle": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "seraphim:music/battle",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.seraphim.boss_music_battle"
+  },
+  "boss_music_final": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "seraphim:music/final",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.seraphim.boss_music_final"
+  },
+  "boss_music_paladin": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "seraphim:music/paladin",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.seraphim.boss_music_paladin"
+  }
+}

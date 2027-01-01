@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "seraphim:chaos_crystal"
+    },
+    "H": {
+      "item": "seraphim:sad_head"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CHC",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "seraphim:lion_face_head"
+  }
+}

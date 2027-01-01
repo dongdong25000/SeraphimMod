@@ -1,0 +1,67 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev' version '7.0.145'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.resources {
+    exclude('**/*.bbmodel')
+}
+
+repositories {
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup('software.bernie.geckolib') }
+    }
+}
+
+// 把所有 asm-* 强制统一到 NeoForge 用的版本，杜绝双版本
+configurations.configureEach {
+    resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'org.ow2.asm') {
+            details.useVersion '9.10.1'
+        }
+    }
+}
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+
+    implementation("software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}") {
+        // 关键：排除 GeckoLib 传递进来的旧 ASM
+        exclude group: 'org.ow2.asm'
+    }
+}
+
+runs {
+    configureEach {
+        modSource sourceSets.main
+        // 去掉了 ignoreList 里的 asm（已由上面的 exclude 解决，留着反而干扰）
+        systemProperty 'ignoreList', 'securejarhandler,mixinextras-neoforge-0.5.5.jar,client-extra,neoforge-'
+    }
+    client { }
+    server { }
+}
+
+processResources {
+    def props = [
+            mod_id: mod_id,
+            mod_name: mod_name,
+            mod_version: mod_version,
+            neo_version: neo_version,
+            minecraft_version: minecraft_version,
+            geckolib_version: geckolib_version,
+    ]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

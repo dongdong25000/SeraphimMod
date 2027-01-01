@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "seraphim:cold_face_head"
+    },
+    {
+      "item": "seraphim:chaos_crystal"
+    },
+    {
+      "item": "seraphim:chaos_crystal"
+    },
+    {
+      "item": "seraphim:chaos_crystal"
+    },
+    {
+      "item": "seraphim:chaos_crystal"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "seraphim:angry_head"
+  }
+}

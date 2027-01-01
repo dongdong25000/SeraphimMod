@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "seraphim:chaos_crystal"
+    },
+    "W": {
+      "item": "seraphim:solar_scepter"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "seraphim:solar_spirit_summon_staff"
+  }
+}

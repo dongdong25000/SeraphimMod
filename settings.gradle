@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        // NeoForge 仓库必须放在前面
+        maven { url = 'https://maven.neoforged.net/releases' }
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+    repositories {
+        mavenCentral()
+        maven {
+            name = 'GeckoLib'
+            url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+            content { includeGroup('software.bernie.geckolib') }
+        }
+    }
+}
+
+// 名字改成和项目实际一致
+rootProject.name = 'SeraphimMod_Static_1.21.1'
